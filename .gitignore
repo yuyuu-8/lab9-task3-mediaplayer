@@ -1,0 +1,17 @@
+# Qt / CMake build output
+build/
+build-*/
+*.user
+*.user.*
+
+# Generated translation binaries
+*.qm
+
+# Generated Qt files
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+*.autosave
+
+# AI / IDE
+.claude/
